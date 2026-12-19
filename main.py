@@ -5,12 +5,12 @@ week without water (at most 160 characters), to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 16-candidate pool across five premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 2 of 5, cactus support group.
+champion last. This revision: 3 of 5, cat doing your job.
 """
 
 import os
 
-LINE = "Day seven: the cactus has started a support group and I am the cautionary tale."
+LINE = "The cat drank from my saucer on Thursday; even he has started doing your job."
 
 
 def main() -> None:
